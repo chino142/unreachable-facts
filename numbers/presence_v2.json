@@ -19,5 +19,10 @@
   "recovered": 46,
   "n": 69,
   "carried": 50
+ },
+ "nogate": {
+  "recovered": 23,
+  "n": 69,
+  "carried": 26
  }
 }
