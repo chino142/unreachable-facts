@@ -1,0 +1,79 @@
+{
+ "note": "Blind human check of Section 9: two independent annotators and an author adjudication, on a 100-record sample of the judged grid. Sheet names are anonymised.",
+ "annotators": [
+  {
+   "sheet": "annotator-1",
+   "n": 97,
+   "agree": 0.856,
+   "kappa": 0.711,
+   "ci": [
+    0.564,
+    0.851
+   ],
+   "human0_judge1": 11,
+   "human1_judge0": 3
+  },
+  {
+   "sheet": "annotator-2",
+   "n": 96,
+   "agree": 0.875,
+   "kappa": 0.748,
+   "ci": [
+    0.609,
+    0.874
+   ],
+   "human0_judge1": 9,
+   "human1_judge0": 3
+  }
+ ],
+ "pairwise": [
+  {
+   "a": "annotator-1",
+   "b": "annotator-2",
+   "n": 99,
+   "agree": 0.808,
+   "kappa": 0.616,
+   "ci": [
+    0.457,
+    0.758
+   ]
+  }
+ ],
+ "consensus": {
+  "n": 78,
+  "judge_agrees": 74,
+  "rate": 0.949
+ },
+ "fleiss": {
+  "kappa": 0.616,
+  "n": 99,
+  "m": 2
+ },
+ "majority": {
+  "n": 78,
+  "judge_agrees": 74,
+  "rate": 0.949
+ },
+ "adjudication": {
+  "disagreements": 19,
+  "tally": {
+   "with_first": 7,
+   "with_second": 11,
+   "unresolved": 1
+  },
+  "n": 96,
+  "agree": 0.938,
+  "kappa": 0.87,
+  "ci": [
+   0.76,
+   0.958
+  ],
+  "human0_judge1": 3,
+  "human1_judge0": 3
+ },
+ "fleiss_with_adjudicator": {
+  "kappa": 0.652,
+  "n": 94,
+  "m": 3
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "rate": {
+  "A": {
+   "n": 40,
+   "k": 7,
+   "rate": 0.175,
+   "sel": 0,
+   "att": null,
+   "fab": 1
+  },
+  "B": {
+   "n": 40,
+   "k": 7,
+   "rate": 0.175,
+   "sel": 0,
+   "att": null,
+   "fab": 1
+  },
+  "C": {
+   "n": 40,
+   "k": 19,
+   "rate": 0.475,
+   "sel": 32,
+   "att": 0.5625,
+   "fab": 0
+  },
+  "D": {
+   "n": 40,
+   "k": 32,
+   "rate": 0.8,
+   "sel": 35,
+   "att": 0.8286,
+   "fab": 1
+  }
+ },
+ "mcn": {
+  "DA": {
+   "d_right_other_wrong": 28,
+   "other_right_d_wrong": 3,
+   "p": 0.0
+  },
+  "DB": {
+   "d_right_other_wrong": 26,
+   "other_right_d_wrong": 1,
+   "p": 0.0
+  },
+  "DC": {
+   "d_right_other_wrong": 18,
+   "other_right_d_wrong": 5,
+   "p": 0.0106
+  }
+ },
+ "intervention": {
+  "production": {
+   "n": 40,
+   "k": 15,
+   "rate": 0.375,
+   "sel": 29,
+   "att": 0.4483,
+   "fab": 1
+  },
+  "mention": {
+   "n": 40,
+   "k": 31,
+   "rate": 0.775,
+   "sel": 34,
+   "att": 0.7941,
+   "fab": 1
+  }
+ },
+ "test_retest": {
+  "agree": 178,
+  "n": 194,
+  "rate": 0.9175257731958762
+ },
+ "pooled_DC": {
+  "d_right_c_wrong": 34,
+  "c_right_d_wrong": 12,
+  "p": 0.0016414913408482334
+ }
+}

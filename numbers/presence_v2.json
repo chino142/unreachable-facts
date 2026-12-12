@@ -1,0 +1,23 @@
+{
+ "note": "presence comparison, carbon, 69 probes; see g4/run/e1-*69-*.jsonl",
+ "forced": {
+  "recovered": 53,
+  "n": 69,
+  "carried": 56
+ },
+ "prodforce": {
+  "recovered": 53,
+  "n": 69,
+  "carried": 56
+ },
+ "prod": {
+  "recovered": 46,
+  "n": 69,
+  "carried": 48
+ },
+ "mention": {
+  "recovered": 46,
+  "n": 69,
+  "carried": 50
+ }
+}

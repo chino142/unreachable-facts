@@ -1,0 +1,528 @@
+{
+ "r3": {
+  "A": {
+   "k": 4,
+   "n": 40,
+   "rate": 0.1,
+   "sel": 0,
+   "att": null
+  },
+  "B": {
+   "k": 5,
+   "n": 40,
+   "rate": 0.125,
+   "sel": 0,
+   "att": null
+  },
+  "C": {
+   "k": 22,
+   "n": 40,
+   "rate": 0.55,
+   "sel": 32,
+   "att": 0.625
+  },
+  "D": {
+   "k": 34,
+   "n": 40,
+   "rate": 0.85,
+   "sel": 36,
+   "att": 0.8888888888888888
+  }
+ },
+ "three_rounds": {
+  "A": {
+   "ks": [
+    5,
+    7,
+    4
+   ],
+   "mean": 5.333333333333333,
+   "std": 1.247219128924647,
+   "n": 40
+  },
+  "B": {
+   "ks": [
+    7,
+    7,
+    5
+   ],
+   "mean": 6.333333333333333,
+   "std": 0.9428090415820634,
+   "n": 40
+  },
+  "C": {
+   "ks": [
+    22,
+    19,
+    22
+   ],
+   "mean": 21.0,
+   "std": 1.4142135623730951,
+   "n": 40
+  },
+  "D": {
+   "ks": [
+    31,
+    32,
+    34
+   ],
+   "mean": 32.333333333333336,
+   "std": 1.247219128924647,
+   "n": 40
+  }
+ },
+ "pooled_DC_3rounds": {
+  "d_right_c_wrong": 50,
+  "c_right_d_wrong": 16,
+  "p": 3.328235017032062e-05
+ },
+ "E": {
+  "k": 36,
+  "n": 40,
+  "rate": 0.9
+ },
+ "E_vs_D": {
+  "gained": [
+   [
+    "P03",
+    "E"
+   ],
+   [
+    "P05",
+    "E"
+   ],
+   [
+    "P11",
+    "E"
+   ],
+   [
+    "P17",
+    "E"
+   ],
+   [
+    "P18",
+    "E"
+   ],
+   [
+    "P27",
+    "E"
+   ]
+  ],
+  "lost": [
+   "P06"
+  ]
+ },
+ "C_oracle": {
+  "k": 30,
+  "n": 40,
+  "rate": 0.75,
+  "per_k": {
+   "1": 0.575,
+   "3": 0.65,
+   "10": 0.65,
+   "5": 0.55
+  },
+  "detail": [
+   {
+    "probe": "P19",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P27",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P15",
+    "k": {
+     "1": false,
+     "3": true,
+     "10": false,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P29",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": false
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P17",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P10",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P38",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P32",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P21",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P33",
+    "k": {
+     "1": false,
+     "3": true,
+     "10": false,
+     "5": false
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P31",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P11",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P36",
+    "k": {
+     "1": true,
+     "3": false,
+     "10": true,
+     "5": false
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P25",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": false,
+     "5": false
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P34",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P06",
+    "k": {
+     "1": false,
+     "3": true,
+     "10": true,
+     "5": false
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P14",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P37",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P26",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P22",
+    "k": {
+     "1": false,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P05",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P18",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P07",
+    "k": {
+     "1": true,
+     "3": false,
+     "10": true,
+     "5": false
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P35",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P13",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P01",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P12",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P03",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P23",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P20",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P30",
+    "k": {
+     "1": false,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P04",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P02",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": true,
+     "5": false
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P40",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P28",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P09",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": false
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P24",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P39",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   },
+   {
+    "probe": "P16",
+    "k": {
+     "1": false,
+     "3": false,
+     "10": false,
+     "5": false
+    },
+    "oracle": false
+   },
+   {
+    "probe": "P08",
+    "k": {
+     "1": true,
+     "3": true,
+     "10": true,
+     "5": true
+    },
+    "oracle": true
+   }
+  ]
+ }
+}

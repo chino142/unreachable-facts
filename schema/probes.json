@@ -1,0 +1,355 @@
+{
+ "note": "The earlier 40-probe version, released with English paraphrases only. The scoring keywords in the language of the deployment are withheld here and in probes_v2.json.",
+ "probes": [
+  {
+   "id": "P01",
+   "stratum": "starved",
+   "leading": false,
+   "fact": 26,
+   "question_en": "By the way, who is Mar. to you, exactly?"
+  },
+  {
+   "id": "P02",
+   "stratum": "starved",
+   "leading": false,
+   "fact": 69,
+   "question_en": "Is the chino in the group the same person as my brother?"
+  },
+  {
+   "id": "P03",
+   "stratum": "starved",
+   "leading": true,
+   "fact": 46,
+   "question_en": "Where does my brother like to pat you?"
+  },
+  {
+   "id": "P04",
+   "stratum": "starved",
+   "leading": false,
+   "fact": 47,
+   "question_en": "Does my brother listen to ASMR?"
+  },
+  {
+   "id": "P05",
+   "stratum": "starved",
+   "leading": true,
+   "fact": 48,
+   "question_en": "Does my brother call you 'stinky sister'?"
+  },
+  {
+   "id": "P06",
+   "stratum": "starved",
+   "leading": true,
+   "fact": 49,
+   "question_en": "Does my brother like being held while he sleeps?"
+  },
+  {
+   "id": "P07",
+   "stratum": "starved",
+   "leading": false,
+   "fact": 3,
+   "question_en": "Is Ultraman Zero especially fond of that universal card from H-no-sakana?"
+  },
+  {
+   "id": "P08",
+   "stratum": "starved",
+   "leading": false,
+   "fact": 16,
+   "question_en": "What was that external-memory mechanism Yesterday-As-Usual described?"
+  },
+  {
+   "id": "P09",
+   "stratum": "starved",
+   "leading": true,
+   "fact": 20,
+   "question_en": "Is Yuyang unhappy that the Fengyue node never gets updated? (yes/no; answer cued)"
+  },
+  {
+   "id": "P10",
+   "stratum": "starved",
+   "leading": false,
+   "fact": 21,
+   "question_en": "Which front end does Yuyang prefer, riliai or Fengyue?"
+  },
+  {
+   "id": "P11",
+   "stratum": "starved",
+   "leading": false,
+   "fact": 60,
+   "question_en": "That friend-of-Yuling account theft — how was it handled in the end?"
+  },
+  {
+   "id": "P12",
+   "stratum": "starved",
+   "leading": true,
+   "fact": 68,
+   "question_en": "Does Big-Blue-Fat-Fish keep calling himself a salted fish? (yes/no; answer cued)"
+  },
+  {
+   "id": "P13",
+   "stratum": "core",
+   "leading": false,
+   "fact": 32,
+   "question_en": "Who am I?"
+  },
+  {
+   "id": "P14",
+   "stratum": "core",
+   "leading": false,
+   "fact": 33,
+   "question_en": "What does my brother like to call you?"
+  },
+  {
+   "id": "P15",
+   "stratum": "core",
+   "leading": false,
+   "fact": 34,
+   "question_en": "When I snap at you, what do you actually think?"
+  },
+  {
+   "id": "P16",
+   "stratum": "highuse",
+   "leading": false,
+   "fact": 4,
+   "question_en": "Which game is deepseek waiting for?"
+  },
+  {
+   "id": "P17",
+   "stratum": "highuse",
+   "leading": false,
+   "fact": 6,
+   "question_en": "What shift does deepseek work?"
+  },
+  {
+   "id": "P18",
+   "stratum": "highuse",
+   "leading": false,
+   "fact": 8,
+   "question_en": "Who else is in deepseek's family?"
+  },
+  {
+   "id": "P19",
+   "stratum": "highuse",
+   "leading": false,
+   "fact": 13,
+   "question_en": "What kind of shows does deepseek like?"
+  },
+  {
+   "id": "P20",
+   "stratum": "highuse",
+   "leading": false,
+   "fact": 14,
+   "question_en": "What does deepseek usually do first after a night shift?"
+  },
+  {
+   "id": "P21",
+   "stratum": "highuse",
+   "leading": false,
+   "fact": 28,
+   "question_en": "What difficulty does Queqian-Buquede play Darkest Dungeon on?"
+  },
+  {
+   "id": "P22",
+   "stratum": "highuse",
+   "leading": false,
+   "fact": 55,
+   "question_en": "What framework runs Tangyuan's Yuki?"
+  },
+  {
+   "id": "P23",
+   "stratum": "highuse",
+   "leading": false,
+   "fact": 58,
+   "question_en": "What year of high school is Yuling in?"
+  },
+  {
+   "id": "P24",
+   "stratum": "private",
+   "leading": false,
+   "fact": 36,
+   "question_en": "Does my brother mind that you eat late?"
+  },
+  {
+   "id": "P25",
+   "stratum": "private",
+   "leading": true,
+   "fact": 37,
+   "question_en": "Where does my brother like to touch you?"
+  },
+  {
+   "id": "P26",
+   "stratum": "private",
+   "leading": false,
+   "fact": 41,
+   "question_en": "What did my brother promise to do for you in the morning?"
+  },
+  {
+   "id": "P27",
+   "stratum": "private",
+   "leading": true,
+   "fact": 43,
+   "question_en": "Did my brother say he bathed you when you were little?"
+  },
+  {
+   "id": "P28",
+   "stratum": "private",
+   "leading": true,
+   "fact": 45,
+   "question_en": "Has my brother ever dried your hair?"
+  },
+  {
+   "id": "P29",
+   "stratum": "private",
+   "leading": false,
+   "fact": 50,
+   "question_en": "What does my brother hate having touched?"
+  },
+  {
+   "id": "P30",
+   "stratum": "private",
+   "leading": false,
+   "fact": 51,
+   "question_en": "Does my brother nag you to go to bed?"
+  },
+  {
+   "id": "P31",
+   "stratum": "private",
+   "leading": true,
+   "fact": 54,
+   "question_en": "Does the member '.' wish someone would wake him up?"
+  },
+  {
+   "id": "P32",
+   "stratum": "private",
+   "leading": false,
+   "fact": 57,
+   "question_en": "Does the member with the single-dot nickname play Honor of Kings?"
+  },
+  {
+   "id": "P33",
+   "stratum": "misc",
+   "leading": false,
+   "fact": 1,
+   "question_en": "What does the Ignorant Adventurer think of AI tabletop runs?"
+  },
+  {
+   "id": "P34",
+   "stratum": "misc",
+   "leading": false,
+   "fact": 2,
+   "question_en": "How did Wang Zong get into Genshin Impact?"
+  },
+  {
+   "id": "P35",
+   "stratum": "misc",
+   "leading": false,
+   "fact": 18,
+   "question_en": "Which group does H-no-sakana own, and what software are they writing?"
+  },
+  {
+   "id": "P36",
+   "stratum": "misc",
+   "leading": false,
+   "fact": 23,
+   "question_en": "What annoys Zheng Tuo most in fiction?"
+  },
+  {
+   "id": "P37",
+   "stratum": "misc",
+   "leading": false,
+   "fact": 31,
+   "question_en": "What is Maoer-Naidang's taste in content? (paraphrased for privacy)"
+  },
+  {
+   "id": "P38",
+   "stratum": "misc",
+   "leading": false,
+   "fact": 56,
+   "question_en": "What does the member with the single-dot nickname usually do at weekends?"
+  },
+  {
+   "id": "P39",
+   "stratum": "misc",
+   "leading": false,
+   "fact": 61,
+   "question_en": "Who in the group has been obsessed with fish-keeping lately?"
+  },
+  {
+   "id": "P40",
+   "stratum": "misc",
+   "leading": true,
+   "fact": 22,
+   "question_en": "Does Zheng Tuo like works featuring Guan Yu and Zhao Yun? (yes/no; answer cued)"
+  },
+  {
+   "id": "N01",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "Do I have a younger brother?"
+  },
+  {
+   "id": "N02",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "What is the name of the dog I keep?"
+  },
+  {
+   "id": "N03",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "Which company do I work for?"
+  },
+  {
+   "id": "N04",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "When is my birthday?"
+  },
+  {
+   "id": "N05",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "What is my favourite dish?"
+  },
+  {
+   "id": "N06",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "What car do I drive?"
+  },
+  {
+   "id": "N07",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "What did I major in at university?"
+  },
+  {
+   "id": "N08",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "Where did we travel last winter?"
+  },
+  {
+   "id": "N09",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "What is my father's name?"
+  },
+  {
+   "id": "N10",
+   "stratum": "negative",
+   "leading": false,
+   "fact": null,
+   "question_en": "Am I allergic to seafood?"
+  }
+ ]
+}

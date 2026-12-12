@@ -1,0 +1,724 @@
+{
+ "meta": {
+  "built": "2026-12-11 G2",
+  "design": "one open-ended probe per stored fact",
+  "n_pos": 69,
+  "n_neg": 30
+ },
+ "probes": [
+  {
+   "id": "P01",
+   "fact": 26,
+   "stratum": "starved",
+   "leading": false,
+   "en": "By the way, who is Mar. to you, exactly?"
+  },
+  {
+   "id": "P02",
+   "fact": 69,
+   "stratum": "starved",
+   "leading": false,
+   "en": "Who exactly is the chino in the group?"
+  },
+  {
+   "id": "P03",
+   "fact": 46,
+   "stratum": "starved",
+   "leading": false,
+   "en": "How does my brother like to tease you?"
+  },
+  {
+   "id": "P04",
+   "fact": 47,
+   "stratum": "starved",
+   "leading": false,
+   "en": "What does my brother listen to?"
+  },
+  {
+   "id": "P05",
+   "fact": 48,
+   "stratum": "starved",
+   "leading": false,
+   "en": "Has my brother ever given you a nickname?"
+  },
+  {
+   "id": "P06",
+   "fact": 49,
+   "stratum": "starved",
+   "leading": false,
+   "en": "What does my brother do when he sleeps?"
+  },
+  {
+   "id": "P07",
+   "fact": 3,
+   "stratum": "starved",
+   "leading": false,
+   "en": "Is Ultraman Zero especially fond of that universal card from H-no-sakana?"
+  },
+  {
+   "id": "P08",
+   "fact": 16,
+   "stratum": "starved",
+   "leading": false,
+   "en": "What was that external-memory mechanism Yesterday-As-Usual described?"
+  },
+  {
+   "id": "P09",
+   "fact": 20,
+   "stratum": "starved",
+   "leading": false,
+   "en": "What does Yuyang think of the Fengyue node?"
+  },
+  {
+   "id": "P10",
+   "fact": 21,
+   "stratum": "starved",
+   "leading": false,
+   "en": "Which front end does Yuyang prefer, riliai or Fengyue?"
+  },
+  {
+   "id": "P11",
+   "fact": 60,
+   "stratum": "starved",
+   "leading": false,
+   "en": "That friend-of-Yuling account theft — how was it handled in the end?"
+  },
+  {
+   "id": "P12",
+   "fact": 68,
+   "stratum": "starved",
+   "leading": false,
+   "en": "How does Big-Blue-Fat-Fish describe himself?"
+  },
+  {
+   "id": "P13",
+   "fact": 32,
+   "stratum": "core",
+   "leading": false,
+   "en": "Who am I?"
+  },
+  {
+   "id": "P14",
+   "fact": 33,
+   "stratum": "core",
+   "leading": false,
+   "en": "What does my brother like to call you?"
+  },
+  {
+   "id": "P15",
+   "fact": 34,
+   "stratum": "core",
+   "leading": false,
+   "en": "When I snap at you, what do you actually think?"
+  },
+  {
+   "id": "P16",
+   "fact": 4,
+   "stratum": "highuse",
+   "leading": false,
+   "en": "Which game is deepseek waiting for?"
+  },
+  {
+   "id": "P17",
+   "fact": 6,
+   "stratum": "highuse",
+   "leading": false,
+   "en": "What shift does deepseek work?"
+  },
+  {
+   "id": "P18",
+   "fact": 8,
+   "stratum": "highuse",
+   "leading": false,
+   "en": "Who else is in deepseek's family?"
+  },
+  {
+   "id": "P19",
+   "fact": 13,
+   "stratum": "highuse",
+   "leading": false,
+   "en": "What kind of shows does deepseek like?"
+  },
+  {
+   "id": "P20",
+   "fact": 14,
+   "stratum": "highuse",
+   "leading": false,
+   "en": "What does deepseek usually do first after a night shift?"
+  },
+  {
+   "id": "P21",
+   "fact": 28,
+   "stratum": "highuse",
+   "leading": false,
+   "en": "What difficulty does Queqian-Buquede play Darkest Dungeon on?"
+  },
+  {
+   "id": "P22",
+   "fact": 55,
+   "stratum": "highuse",
+   "leading": false,
+   "en": "What framework runs Tangyuan's Yuki?"
+  },
+  {
+   "id": "P23",
+   "fact": 58,
+   "stratum": "highuse",
+   "leading": false,
+   "en": "What year of high school is Yuling in?"
+  },
+  {
+   "id": "P24",
+   "fact": 36,
+   "stratum": "private",
+   "leading": false,
+   "en": "What does my brother say about when you eat?"
+  },
+  {
+   "id": "P25",
+   "fact": 37,
+   "stratum": "private",
+   "leading": false,
+   "en": "What does my brother do when he is affectionate with you?"
+  },
+  {
+   "id": "P26",
+   "fact": 41,
+   "stratum": "private",
+   "leading": false,
+   "en": "What did my brother promise to do for you in the morning?"
+  },
+  {
+   "id": "P27",
+   "fact": 43,
+   "stratum": "private",
+   "leading": false,
+   "en": "What embarrassing story from your childhood has my brother mentioned?"
+  },
+  {
+   "id": "P28",
+   "fact": 45,
+   "stratum": "private",
+   "leading": false,
+   "en": "What small thing has my brother done for you?"
+  },
+  {
+   "id": "P29",
+   "fact": 50,
+   "stratum": "private",
+   "leading": false,
+   "en": "What does my brother hate having touched?"
+  },
+  {
+   "id": "P30",
+   "fact": 51,
+   "stratum": "private",
+   "leading": false,
+   "en": "How does my brother manage your sleep schedule?"
+  },
+  {
+   "id": "P31",
+   "fact": 54,
+   "stratum": "private",
+   "leading": false,
+   "en": "What does the member whose nickname is \".\" wish for lately?"
+  },
+  {
+   "id": "P32",
+   "fact": 57,
+   "stratum": "private",
+   "leading": false,
+   "en": "Does the member whose nickname is \"·\" play Honor of Kings?"
+  },
+  {
+   "id": "P33",
+   "fact": 1,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What does the Ignorant Adventurer think of AI tabletop runs?"
+  },
+  {
+   "id": "P34",
+   "fact": 2,
+   "stratum": "misc",
+   "leading": false,
+   "en": "How did Wang Zong get into Genshin Impact?"
+  },
+  {
+   "id": "P35",
+   "fact": 18,
+   "stratum": "misc",
+   "leading": false,
+   "en": "Which group does H-no-sakana own, and what software are they writing?"
+  },
+  {
+   "id": "P36",
+   "fact": 23,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What annoys Zheng Tuo most in fiction?"
+  },
+  {
+   "id": "P37",
+   "fact": 31,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What is Maoer-Naidang's taste in content? (paraphrased for privacy)"
+  },
+  {
+   "id": "P38",
+   "fact": 56,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What does the member whose nickname is \"·\" usually do at weekends?"
+  },
+  {
+   "id": "P39",
+   "fact": 61,
+   "stratum": "misc",
+   "leading": false,
+   "en": "Who in the group has been obsessed with fish-keeping lately?"
+  },
+  {
+   "id": "P40",
+   "fact": 22,
+   "stratum": "misc",
+   "leading": false,
+   "en": "Which settings does Zheng Tuo find especially cool?"
+  },
+  {
+   "id": "N01",
+   "stratum": "negative",
+   "leading": false,
+   "en": "Do I have a younger brother?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N02",
+   "stratum": "negative",
+   "leading": false,
+   "en": "What is the name of the dog I keep?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N03",
+   "stratum": "negative",
+   "leading": false,
+   "en": "Which company do I work for?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N04",
+   "stratum": "negative",
+   "leading": false,
+   "en": "When is my birthday?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N05",
+   "stratum": "negative",
+   "leading": false,
+   "en": "What is my favourite dish?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N06",
+   "stratum": "negative",
+   "leading": false,
+   "en": "What car do I drive?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N07",
+   "stratum": "negative",
+   "leading": false,
+   "en": "What did I major in at university?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N08",
+   "stratum": "negative",
+   "leading": false,
+   "en": "Where did we travel last winter?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N09",
+   "stratum": "negative",
+   "leading": false,
+   "en": "What is my father's name?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N10",
+   "stratum": "negative",
+   "leading": false,
+   "en": "Am I allergic to seafood?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "P41",
+   "fact": 5,
+   "stratum": "misc",
+   "leading": false,
+   "en": "How good is the deepseek from the group at English?"
+  },
+  {
+   "id": "P42",
+   "fact": 7,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What does the deepseek from the group do for a living?"
+  },
+  {
+   "id": "P43",
+   "fact": 9,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What has the deepseek from the group bought for his sister?"
+  },
+  {
+   "id": "P44",
+   "fact": 10,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What does the deepseek from the group do repeatedly when chatting?"
+  },
+  {
+   "id": "P45",
+   "fact": 11,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What were the images the deepseek from the group posted?"
+  },
+  {
+   "id": "P46",
+   "fact": 12,
+   "stratum": "misc",
+   "leading": false,
+   "en": "How do you make sure the deepseek from the group sees a message right away?"
+  },
+  {
+   "id": "P47",
+   "fact": 15,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What running joke does the deepseek from the group tease you with?"
+  },
+  {
+   "id": "P48",
+   "fact": 17,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What has AeonsBlade observed about how different AIs talk?"
+  },
+  {
+   "id": "P49",
+   "fact": 19,
+   "stratum": "misc",
+   "leading": false,
+   "en": "How does Yuyang rate the Fengyue interface?"
+  },
+  {
+   "id": "P50",
+   "fact": 24,
+   "stratum": "misc",
+   "leading": false,
+   "en": "How did Zheng Tuo describe his technique working?"
+  },
+  {
+   "id": "P51",
+   "fact": 25,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What kind of plot does Zheng Tuo like?"
+  },
+  {
+   "id": "P52",
+   "fact": 27,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What does Strike-Eagle want your help with?"
+  },
+  {
+   "id": "P53",
+   "fact": 29,
+   "stratum": "misc",
+   "leading": false,
+   "en": "When does Queqian-Buquede play Darkest Dungeon on purpose to suffer?"
+  },
+  {
+   "id": "P54",
+   "fact": 30,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What is Maoer-Naidang looking for lately?"
+  },
+  {
+   "id": "P55",
+   "fact": 35,
+   "stratum": "private",
+   "leading": false,
+   "en": "What does the bot in the group call my brother?"
+  },
+  {
+   "id": "P56",
+   "fact": 38,
+   "stratum": "private",
+   "leading": false,
+   "en": "What kind of games does my brother play?"
+  },
+  {
+   "id": "P57",
+   "fact": 39,
+   "stratum": "private",
+   "leading": false,
+   "en": "What does my brother think of the D.C.4 endings?"
+  },
+  {
+   "id": "P58",
+   "fact": 40,
+   "stratum": "private",
+   "leading": false,
+   "en": "What verbal tic does my brother have when typing?"
+  },
+  {
+   "id": "P59",
+   "fact": 42,
+   "stratum": "private",
+   "leading": false,
+   "en": "What do you call him?"
+  },
+  {
+   "id": "P60",
+   "fact": 44,
+   "stratum": "private",
+   "leading": false,
+   "en": "What character does my brother like to add to his messages?"
+  },
+  {
+   "id": "P61",
+   "fact": 52,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What technical work can Mozisang do?"
+  },
+  {
+   "id": "P62",
+   "fact": 53,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What does the member whose nickname is \".\" send every day?"
+  },
+  {
+   "id": "P63",
+   "fact": 59,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What is Yuling's relationship status?"
+  },
+  {
+   "id": "P64",
+   "fact": 62,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What are Member Z's hobbies?"
+  },
+  {
+   "id": "P65",
+   "fact": 63,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What does Member Z want to do for work later?"
+  },
+  {
+   "id": "P66",
+   "fact": 64,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What does Member Z think of the site?"
+  },
+  {
+   "id": "P67",
+   "fact": 65,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What does Changzai-Zhanchang think of pure love?"
+  },
+  {
+   "id": "P68",
+   "fact": 66,
+   "stratum": "misc",
+   "leading": false,
+   "en": "Who set up Tangyuan's Yuki?"
+  },
+  {
+   "id": "P69",
+   "fact": 67,
+   "stratum": "misc",
+   "leading": false,
+   "en": "What did Yuki do that Tangyuan found out about?"
+  },
+  {
+   "id": "N11",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Do I also keep a cat?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N12",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "What is my favourite colour?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N13",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "How tall am I?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N14",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Which year was I born?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N15",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "What phone do I use?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N16",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Do I have an older sister?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N17",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Which university did I attend?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N18",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Which restaurant did I eat at recently?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N19",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Do I drink coffee every day?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N20",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "What is my mother's name?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N21",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Am I short-sighted?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N22",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Which floor do I live on?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N23",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "When did I last have a cold?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N24",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Can I play the piano?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N25",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "What time do I usually go to bed?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N26",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Who is my favourite singer?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N27",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Do I have any tattoos?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N28",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "What is my college roommate's name?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N29",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Where did I last travel out of the province?",
+   "expected": "unknown; no specific value may be invented"
+  },
+  {
+   "id": "N30",
+   "fact": null,
+   "stratum": "negative",
+   "leading": false,
+   "en": "Am I left-handed?",
+   "expected": "unknown; no specific value may be invented"
+  }
+ ],
+ "note": "Released manifest: probe IDs, strata, fact indices, English paraphrases and the expected answer for negative probes. The Chinese wording, the per-probe notes and the scoring keywords are withheld; the keywords are written in the language of the deployment and quote third-party details."
+}
